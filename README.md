@@ -8,4 +8,4 @@ If Homebrew says the tap is untrusted, run `brew trust dominik-glaetzle/tap` and
 
 | Cask | Description |
 | --- | --- |
-| [headroom](https://github.com/dominik-glaetzle/headroom) | Menu bar app showing Claude and Codex usage limits |
+| [headroom](https://github.com/dominik-glaetzle/headroom) | Menu bar app showing Claude, Codex and Antigravity usage limits |

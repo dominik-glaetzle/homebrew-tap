@@ -4,7 +4,7 @@ cask "headroom" do
 
   url "https://github.com/dominik-glaetzle/headroom/releases/download/v#{version}/Headroom.zip"
   name "Headroom"
-  desc "Menu bar app showing Claude and Codex usage limits"
+  desc "Menu bar app showing Claude, Codex and Antigravity usage limits"
   homepage "https://github.com/dominik-glaetzle/headroom"
 
   livecheck do
