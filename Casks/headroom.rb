@@ -1,6 +1,6 @@
 cask "headroom" do
-  version "1.0.0"
-  sha256 "0d9ccc35bab2453c1e3cd840c4f843288673668b032209155cc8b4ec2bbdbf81"
+  version "1.1.0"
+  sha256 "0461c8c2b8f70845f526b7cc938ae62858d4195e91cc79b4f6261b66ddf7d921"
 
   url "https://github.com/dominik-glaetzle/headroom/releases/download/v#{version}/Headroom.zip"
   name "Headroom"
