@@ -12,20 +12,18 @@ cask "headroom" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Headroom.app"
 
   # The app is ad-hoc signed, not notarized. Clear the quarantine flag so
   # Gatekeeper doesn't block the first launch.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Headroom.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/Headroom.app"]
   end
 
   uninstall quit: "io.github.dominik-glaetzle.Headroom"
 
-  zap trash: [
-    "~/Library/Preferences/io.github.dominik-glaetzle.Headroom.plist",
-  ]
+  zap trash: "~/Library/Preferences/io.github.dominik-glaetzle.Headroom.plist"
 end
